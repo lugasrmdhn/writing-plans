@@ -202,3 +202,9 @@ them to review the plan and choose an execution method before implementation.
 
 **If Native chosen:**
 - **REQUIRED SUB-SKILL:** Use superpowers:executing-plans
+
+## House adaptation — how lugas works
+
+- The Execution Handoff below is overridden for lugas: when he has ordered the work, don't park the plan on a review-and-choose question. Save the plan, hand over its path, state the execution method you recommend in one line, and proceed with it. Ask only when a genuinely open choice would change the plan's shape.
+- Every path, signature and value in the plan must come from the real spec or the codebase in front of you — read the files before naming them. An invented path or interface is a plan defect.
+- One plan to completion before switching tasks. Report briefly in casual Indonesian: plan path, task count, and how execution will run.
